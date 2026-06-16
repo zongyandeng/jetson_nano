@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+
+# Logs and captured data
+logs/**/*.jpg
+logs/**/*.jpeg
+logs/**/*.png
+logs/**/*.mp4
+logs/**/*.avi
+logs/**/*.csv
+logs/**/*.jsonl
+!logs/.gitkeep
+!logs/README.md
+
+# Local config
+vision/config.local.json
+*.local
+.env
+.env.*
+
+# Jetson / CV generated artifacts
+*.engine
+*.plan
+*.onnx
+*.pt
+*.pth
+captures/
+recordings/
+
+# Arduino / PlatformIO local build files
+.pio/
+*.hex
+*.elf
+
+# C/C++ build files
+CMakeFiles/
+CMakeCache.txt
+compile_commands.json
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

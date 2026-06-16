@@ -1,0 +1,12 @@
+{
+  "hsv_lower": [0, 0, 145],
+  "hsv_upper": [179, 80, 255],
+  "min_area": 400,
+  "focal_length_px": 700.0,
+  "target_real_width_m": 0.073,
+  "horizontal_fov_deg": 62.2,
+  "shoot_angle_tolerance_deg": 2.0,
+  "shoot_min_distance_m": 0.4,
+  "shoot_max_distance_m": 3.0
+}
+
